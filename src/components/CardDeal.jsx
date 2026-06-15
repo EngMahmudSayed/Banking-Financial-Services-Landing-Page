@@ -21,7 +21,11 @@ const CardDeal = () => {
 
         {/* Right — Chart Mockup */}
 
-        <img src={card} alt="Card image" className="w-full h-full " />
+        <img
+          src={card}
+          alt="Card image"
+          className="w-full h-full max-w-142.5 animate-slide-in-right"
+        />
       </div>
     </section>
   );
