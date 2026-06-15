@@ -1,4 +1,4 @@
-import discount from "../assets/discount.svg";
+import discount from "../assets/Discount.svg";
 import arrow from "../assets/arrow-up.svg";
 
 import robot from "../assets/robot.png";
